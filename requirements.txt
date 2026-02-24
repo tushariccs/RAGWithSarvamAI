@@ -1,0 +1,13 @@
+langchain
+langchain-core
+langchain-huggingface
+ipykernel
+openai
+python-dotenv
+langchain-classic
+langchain-groq
+langchain-text-splitters
+faiss-cpu
+streamlit
+sentence-transformers
+sarvamai
